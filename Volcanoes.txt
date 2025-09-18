@@ -1,0 +1,7 @@
+Latitude,Longitude,Name,Elevation
+33.42,132.32,Mount Aso,1592
+37.73,14.99,Mount Etna,3329
+46.20,-122.18,Mount St. Helens,2549
+19.47,-155.60,Mauna Loa,4169
+60.48,-152.74,Mount Redoubt,3108
+35.36,138.73,Mount Fuji,3776
